@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "BNB",
+    " O "
+  ],
+  "key": {
+    "B": { "item": "minecraft:blaze_rod" },
+    "N": { "item": "minecraft:netherite_ingot" },
+    "O": { "item": "minecraft:obsidian" }
+  },
+  "result": {
+    "item": "infernalgreatsword:infernal_greatsword",
+    "count": 1
+  }
+}

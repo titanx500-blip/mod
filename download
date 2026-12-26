@@ -1,0 +1,22 @@
+# gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# eclipse
+bin/
+.classpath
+.project
+.settings/
+
+# idea
+.idea/
+*.ipr
+*.iml
+*.iws
+
+# vscode
+.vscode/
+
+# macos
+.DS_Store
